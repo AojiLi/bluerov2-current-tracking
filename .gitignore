@@ -1,0 +1,26 @@
+# Training runs and evaluation records are not distributed with the code
+logs/
+outputs/
+runs/
+wandb/
+multirun/
+
+# Generated build products
+build/
+dist/
+*.egg-info/
+paper/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Editor / OS
+.vscode/
+.DS_Store
+*.swp

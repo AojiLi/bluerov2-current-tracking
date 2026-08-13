@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bluerov2-low-level-tracker"
+version = "0.1.0"
+description = "A* path planning and replaceable low-level control for BlueROV2 Heavy"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "torch>=2.0",
+  "gymnasium>=0.29",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+include = ["bluerov2_heavy*", "low_level_tracker*", "planning*"]
+
+[tool.setuptools.package-data]
+bluerov2_heavy = ["data/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

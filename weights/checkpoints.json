@@ -1,0 +1,126 @@
+{
+  "lts_mlp": {
+    "seed42": {
+      "variant": "lts",
+      "agent": "mlp",
+      "ppo_iteration": 1499,
+      "file": "weights/lts_mlp/seed42.pt"
+    },
+    "seed43": {
+      "variant": "lts",
+      "agent": "mlp",
+      "ppo_iteration": 750,
+      "file": "weights/lts_mlp/seed43.pt"
+    },
+    "seed44": {
+      "variant": "lts",
+      "agent": "mlp",
+      "ppo_iteration": 1499,
+      "file": "weights/lts_mlp/seed44.pt"
+    }
+  },
+  "current_mlp": {
+    "seed42": {
+      "variant": "current",
+      "agent": "mlp",
+      "ppo_iteration": 1499,
+      "file": "weights/current_mlp/seed42.pt"
+    },
+    "seed43": {
+      "variant": "current",
+      "agent": "mlp",
+      "ppo_iteration": 1499,
+      "file": "weights/current_mlp/seed43.pt"
+    },
+    "seed44": {
+      "variant": "current",
+      "agent": "mlp",
+      "ppo_iteration": 1499,
+      "file": "weights/current_mlp/seed44.pt"
+    }
+  },
+  "integral_mlp": {
+    "seed42": {
+      "variant": "current_integral",
+      "agent": "mlp",
+      "ppo_iteration": 450,
+      "file": "weights/integral_mlp/seed42.pt"
+    },
+    "seed43": {
+      "variant": "current_integral",
+      "agent": "mlp",
+      "ppo_iteration": 700,
+      "file": "weights/integral_mlp/seed43.pt"
+    },
+    "seed44": {
+      "variant": "current_integral",
+      "agent": "mlp",
+      "ppo_iteration": 1499,
+      "file": "weights/integral_mlp/seed44.pt"
+    },
+    "seed45": {
+      "variant": "current_integral",
+      "agent": "mlp",
+      "ppo_iteration": 1499,
+      "file": "weights/integral_mlp/seed45.pt"
+    },
+    "seed46": {
+      "variant": "current_integral",
+      "agent": "mlp",
+      "ppo_iteration": 1499,
+      "file": "weights/integral_mlp/seed46.pt"
+    }
+  },
+  "integral_gru": {
+    "seed42": {
+      "variant": "current_integral",
+      "agent": "gru",
+      "ppo_iteration": 1250,
+      "file": "weights/integral_gru/seed42.pt"
+    },
+    "seed43": {
+      "variant": "current_integral",
+      "agent": "gru",
+      "ppo_iteration": 1000,
+      "file": "weights/integral_gru/seed43.pt"
+    },
+    "seed44": {
+      "variant": "current_integral",
+      "agent": "gru",
+      "ppo_iteration": 1499,
+      "file": "weights/integral_gru/seed44.pt"
+    }
+  },
+  "aw_mlp": {
+    "seed42": {
+      "variant": "current_integral_aw",
+      "agent": "mlp",
+      "ppo_iteration": 400,
+      "file": "weights/aw_mlp/seed42.pt"
+    },
+    "seed43": {
+      "variant": "current_integral_aw",
+      "agent": "mlp",
+      "ppo_iteration": 1499,
+      "file": "weights/aw_mlp/seed43.pt"
+    },
+    "seed44": {
+      "variant": "current_integral_aw",
+      "agent": "mlp",
+      "ppo_iteration": 450,
+      "file": "weights/aw_mlp/seed44.pt"
+    },
+    "seed45": {
+      "variant": "current_integral_aw",
+      "agent": "mlp",
+      "ppo_iteration": 450,
+      "file": "weights/aw_mlp/seed45.pt"
+    },
+    "seed46": {
+      "variant": "current_integral_aw",
+      "agent": "mlp",
+      "ppo_iteration": 700,
+      "file": "weights/aw_mlp/seed46.pt"
+    }
+  }
+}
