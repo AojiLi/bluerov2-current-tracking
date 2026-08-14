@@ -1,4 +1,6 @@
-# BlueROV2 station keeping and path following in time-varying currents
+# Learning to Hold Station
+
+Conditional integration for 6-DOF control of underwater vehicles in time-varying currents.
 
 Isaac Lab environment, training and evaluation code for **conditional integration
 driven by control allocation** — a 6-DOF low-level tracker for a BlueROV2 Heavy
